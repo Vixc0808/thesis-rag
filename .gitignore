@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+data/chroma/
+data/uploads/*
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+data/eval_results/
+data/*.log
+data/*.err
+dist/
+.streamlit/secrets.toml

@@ -1,0 +1,44 @@
+{"id": "q01", "type": "single", "answerable": true, "match": "any", "question": "迟到20分钟怎么处理？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["旷工半天"]}
+{"id": "q02", "type": "single", "answerable": true, "match": "any", "question": "每月最多允许补卡几次？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["3"]}
+{"id": "q03", "type": "single", "answerable": true, "match": "any", "question": "工作日加班费是小时工资的几倍？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["1.5"]}
+{"id": "q04", "type": "single", "answerable": true, "match": "any", "question": "工龄4年的员工有几天年假？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["7"]}
+{"id": "q05", "type": "single", "answerable": true, "match": "any", "question": "连续请假4天由谁审批？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["总经理"]}
+{"id": "q06", "type": "single", "answerable": true, "match": "any", "question": "一线城市住宿标准每晚多少？", "expected_sources": ["报销制度.md"], "expected_keywords": ["600"]}
+{"id": "q07", "type": "single", "answerable": true, "match": "any", "question": "出差餐补每天多少？", "expected_sources": ["报销制度.md"], "expected_keywords": ["80"]}
+{"id": "q08", "type": "single", "answerable": true, "match": "any", "question": "发票需要在费用发生后多少天内提交？", "expected_sources": ["报销制度.md"], "expected_keywords": ["30"]}
+{"id": "q09", "type": "single", "answerable": true, "match": "any", "question": "单笔报销1万元由谁审批？", "expected_sources": ["报销制度.md"], "expected_keywords": ["财务总监"]}
+{"id": "q10", "type": "single", "answerable": true, "match": "any", "question": "市内交通单次报销上限是多少？", "expected_sources": ["报销制度.md"], "expected_keywords": ["50"]}
+{"id": "q11", "type": "single", "answerable": true, "match": "any", "question": "单元测试覆盖率不得低于多少？", "expected_sources": ["项目规范.md"], "expected_keywords": ["70"]}
+{"id": "q12", "type": "single", "answerable": true, "match": "any", "question": "P0级缺陷多久内响应？", "expected_sources": ["项目规范.md"], "expected_keywords": ["2小时"]}
+{"id": "q13", "type": "single", "answerable": true, "match": "any", "question": "版本发布窗口是每周哪几天？", "expected_sources": ["项目规范.md"], "expected_keywords": ["周三"]}
+{"id": "q14", "type": "single", "answerable": true, "match": "any", "question": "新员工入职培训持续几天？", "expected_sources": ["培训制度.md"], "expected_keywords": ["3天"]}
+{"id": "q15", "type": "single", "answerable": true, "match": "any", "question": "员工每年培训不少于多少学时？", "expected_sources": ["培训制度.md"], "expected_keywords": ["24"]}
+{"id": "q16", "type": "single", "answerable": true, "match": "any", "question": "系统密码多久更换一次？", "expected_sources": ["信息安全规范.md"], "expected_keywords": ["90"]}
+{"id": "q17", "type": "multi", "answerable": true, "match": "all", "question": "迟到超过15分钟怎么处理？补卡最晚什么时候提交？", "expected_sources": ["考勤制度.md"], "expected_keywords": ["旷工半天", "18:00"]}
+{"id": "q18", "type": "multi", "answerable": true, "match": "all", "question": "工龄4年有几天年假？一线城市住宿标准是多少？", "expected_sources": ["考勤制度.md", "报销制度.md"], "expected_keywords": ["7", "600"]}
+{"id": "q19", "type": "multi", "answerable": true, "match": "all", "question": "代码评审需要几人？版本发布窗口是哪几天？", "expected_sources": ["项目规范.md"], "expected_keywords": ["两人", "周三"]}
+{"id": "q20", "type": "multi", "answerable": true, "match": "all", "question": "年度培训不少于多少学时？外部培训由谁审批？", "expected_sources": ["培训制度.md"], "expected_keywords": ["24", "人力资源总监"]}
+{"id": "q21", "type": "multi", "answerable": true, "match": "all", "question": "密码长度有什么要求？安全事件多久内上报？", "expected_sources": ["信息安全规范.md"], "expected_keywords": ["12", "1小时"]}
+{"id": "q22", "type": "multi", "answerable": true, "match": "all", "question": "客户投诉多久内响应？退款多久到账？", "expected_sources": ["客户服务规范.md"], "expected_keywords": ["2小时", "7个工作日"]}
+{"id": "q23", "type": "multi", "answerable": true, "match": "all", "question": "采购需向几家供应商询价？到货后多久验收？", "expected_sources": ["采购流程.md"], "expected_keywords": ["3家", "3个工作日"]}
+{"id": "q24", "type": "multi", "answerable": true, "match": "all", "question": "工作日加班费是几倍？P0缺陷多久响应？", "expected_sources": ["考勤制度.md", "项目规范.md"], "expected_keywords": ["1.5", "2小时"]}
+{"id": "q25", "type": "multi", "answerable": true, "match": "all", "question": "餐补每天多少？市内交通单次上限多少？", "expected_sources": ["报销制度.md"], "expected_keywords": ["80", "50"]}
+{"id": "q26", "type": "multi", "answerable": true, "match": "all", "question": "设备最长借用几天？设备多久盘点一次？", "expected_sources": ["设备清单.md"], "expected_keywords": ["7天", "每季度"]}
+{"id": "q27", "type": "table", "answerable": true, "match": "any", "question": "E-002设备的负责人是谁？状态是什么？", "expected_sources": ["设备清单.md"], "expected_keywords": ["李娜", "维修"]}
+{"id": "q28", "type": "table", "answerable": true, "match": "any", "question": "哪些设备处于闲置状态？", "expected_sources": ["设备清单.md"], "expected_keywords": ["交换机C"]}
+{"id": "q29", "type": "table", "answerable": true, "match": "any", "question": "王强负责哪些设备？请给出设备编号。", "expected_sources": ["设备清单.md"], "expected_keywords": ["E-003", "E-006"]}
+{"id": "q30", "type": "table", "answerable": true, "match": "any", "question": "设备台账里一共登记了几台设备？", "expected_sources": ["设备清单.md"], "expected_keywords": ["8"]}
+{"id": "q31", "type": "table", "answerable": true, "match": "any", "question": "P1级工单的响应时限是多久？", "expected_sources": ["客户服务规范.md"], "expected_keywords": ["4小时"]}
+{"id": "q32", "type": "table", "answerable": true, "match": "any", "question": "投诉升级顺序是什么？", "expected_sources": ["客户服务规范.md"], "expected_keywords": ["客服主管", "运营总监"]}
+{"id": "q33", "type": "negative", "answerable": false, "match": "any", "question": "加班可以申请调休吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q34", "type": "negative", "answerable": false, "match": "any", "question": "周末加班有餐补吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q35", "type": "negative", "answerable": false, "match": "any", "question": "设备可以带回家使用吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q36", "type": "negative", "answerable": false, "match": "any", "question": "年假未休完可以折算成工资吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q37", "type": "unanswerable", "answerable": false, "match": "any", "question": "公司年会在几月举办？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q38", "type": "unanswerable", "answerable": false, "match": "any", "question": "员工生日有什么福利？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q39", "type": "unanswerable", "answerable": false, "match": "any", "question": "公司一共有几个分公司？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q40", "type": "unanswerable", "answerable": false, "match": "any", "question": "公司有股票期权计划吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q41", "type": "unanswerable", "answerable": false, "match": "any", "question": "食堂本周菜单是什么？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q42", "type": "unanswerable", "answerable": false, "match": "any", "question": "公司提供停车位吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q43", "type": "unanswerable", "answerable": false, "match": "any", "question": "今年服务器采购预算是多少？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
+{"id": "q44", "type": "unanswerable", "answerable": false, "match": "any", "question": "公司提供员工宿舍吗？", "expected_sources": [], "expected_keywords": ["资料未提及"]}
